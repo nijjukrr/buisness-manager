@@ -821,7 +821,7 @@ function renderOrderLines() {
         ${lineTotal}
       </div>
 
-      <button class="btn btn-danger btn-sm" aria-label="Remove item" onclick="removeOrderLine(${idx})" ${orderLines.length===1 && !line.itemId ?'disabled':''}>✕</button>
+      <button class="btn btn-danger btn-sm" aria-label="Remove item" title="Remove item" onclick="removeOrderLine(${idx})" ${orderLines.length===1 && !line.itemId ?'disabled':''}>✕</button>
     </div>`;
   }).join('');
   document.getElementById('order-item-count').textContent = orderLines.filter(l => l.itemId).length + ' items';
